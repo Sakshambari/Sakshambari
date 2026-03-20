@@ -1,10 +1,7 @@
-- 👋 Hi, I’m @Sakshambari
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+🚀 Android & Web Developer
+💡 Backend (Basics) | AI Enthusiast
 
-<!---
-Sakshambari/Sakshambari is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->dbbdbddbdbdbdbd;ddbdbdbdbdbbdbdbbdbdbbdbbdbbdbbbbb
+I enjoy turning ideas into real-world applications through clean and scalable code.
+Currently expanding my skills in backend development and AI while building impactful projects.
+
+Always learning. Always building.
