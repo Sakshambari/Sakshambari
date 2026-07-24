@@ -1,7 +1,24 @@
-🚀 Android & Web Developer
-💡 Backend (Basics) | AI Enthusiast
+# Hi, I'm Saksham Bari 👋
 
-I enjoy turning ideas into real-world applications through clean and scalable code.
-Currently expanding my skills in backend development and AI while building impactful projects.
+🎓 B.Tech Computer Engineering Student
+💻 Full Stack & AI/ML Developer
+🧠 Passionate about Explainable AI, Computer Vision, and Backend Development
+🌱 Currently learning FastAPI, React, PyTorch, Docker, and Cloud
 
-Always learning. Always building.
+## Tech Stack
+
+Python • Java • C++
+React • Node.js • FastAPI
+MongoDB • MySQL
+Git • GitHub • Docker
+
+## Featured Projects
+
+🩺 XAI Medical Diagnosis Assistant
+📱 Smart Attendance System
+🌐 Full Stack Web Applications
+
+## Connect
+
+LinkedIn:
+Email: sakshambari4444@gmail.com
