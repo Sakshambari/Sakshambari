@@ -21,11 +21,9 @@ I've also worked on a Smart Attendance System.
 
 ## 🛠️ Tech Stack
 
-- **Languages:** Python, Java, C++, JavaScript, TypeScript, Kotlin
-- **Frontend:** React, HTML, CSS
-- **Backend:** FastAPI, Node.js
-- **Data and ML:** PyTorch, MongoDB, MySQL, PostgreSQL
-- **Tools:** Git, GitHub, Docker
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,kotlin,react,html,css,fastapi,nodejs,pytorch,mongodb,mysql,postgres,git,github,docker&perline=9" alt="Python, Java, C++, JavaScript, TypeScript, Kotlin, React, HTML, CSS, FastAPI, Node.js, PyTorch, MongoDB, MySQL, PostgreSQL, Git, GitHub, Docker">
+</p>
 
 ## 🌱 Currently Learning
 
