@@ -1,8 +1,13 @@
-# Hi, I'm Saksham Bari 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="Saksham Bari: full stack and explainable AI, Pune" width="100%">
+</p>
 
-**B.Tech Computer Engineering student in Pune, India, building full stack and AI/ML projects.**
+<p align="center">
+  <a href="https://www.linkedin.com/in/saksham-bari-717214281"><img src="https://img.shields.io/badge/LinkedIn-Saksham_Bari-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:sakshambari4444@gmail.com"><img src="https://img.shields.io/badge/Email-Write_to_me-4FD1C5?style=for-the-badge" alt="Email"></a>
+</p>
 
-I'm interested in explainable AI, computer vision and backend development.
+I'm a B.Tech Computer Engineering student who likes building the whole thing: the API, the model behind it and the screen people use. Lately that has meant MailTrace AI, for investigating suspicious emails, and ThoraSAM, an explainable chest X-ray app.
 
 ## 🚀 Featured Projects
 
@@ -26,9 +31,6 @@ I've also worked on a Smart Attendance System.
 
 FastAPI, React, PyTorch, Docker and Cloud
 
-## 📫 Connect
-
-- [LinkedIn](https://www.linkedin.com/in/saksham-bari-717214281)
-- [Email](mailto:sakshambari4444@gmail.com)
+---
 
 Open to internships and freelance work.
